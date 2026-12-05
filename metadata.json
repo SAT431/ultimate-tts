@@ -1,0 +1,6 @@
+{
+  "name": "Nebullyte Voice Studio",
+  "description": "AI-powered cinematic voiceover, script direction, multi-track audio timeline, and studio mastering workstation for documentary creators and storytellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-studio-bg: #0c0e12;
+  --color-studio-panel: #12151b;
+  --color-studio-surface: #181c24;
+  --color-studio-elevated: #1f2430;
+  --color-studio-border: #262c3a;
+  --color-studio-border-strong: #343c4e;
+  --color-studio-accent: #5b6cf9;
+  --color-studio-accent-hover: #6d7cfa;
+  --color-studio-text: #e6eaf2;
+  --color-studio-muted: #929cb2;
+  --color-studio-subtle: #646f85;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: var(--color-studio-bg);
+    color: var(--color-studio-text);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  button,
+  select,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Precision DAW scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #0f1217;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b3242;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3d465c;
+}
+
+/* Precision studio fader / range slider */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: #262c3a;
+  border-radius: 2px;
+  outline: none;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: #e6eaf2;
+  border: 1px solid #5b6cf9;
+  cursor: pointer;
+  transition: transform 120ms ease, background-color 120ms ease;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb:hover {
+  background: #ffffff;
+  transform: scale(1.1);
+}
+
+input[type="range"].studio-slider:focus-visible {
+  box-shadow: 0 0 0 2px rgba(91, 108, 249, 0.5);
+}
